@@ -16,7 +16,29 @@ const geistMono = Geist_Mono({
 
 export const metadata: Metadata = {
   title: "메랜틱톡",
-  description: "메이플스토리 버프 타이머",
+  description: "메이플랜드 버프 타이머",
+  openGraph: {
+    title: "메랜틱톡",
+    description: "메이플랜드 버프 타이머를 사용하여 게임을 더 효율적으로 즐기세요",
+    url: "https://mapleland-tictok.vercel.app",
+    siteName: "메랜틱톡",
+    images: [
+      {
+        url: "/tictok.gif",
+        width: 1200,
+        height: 630,
+        alt: "메랜틱톡",
+      },
+    ],
+    locale: "ko_KR",
+    type: "website",
+  },
+  twitter: {
+    card: "summary_large_image",
+    title: "메랜틱톡",
+    description: "메이플랜드 버프 타이머를 사용하여 게임을 더 효율적으로 즐기세요",
+    images: ["/tictok.gif"],
+  },
 };
 
 export default function RootLayout({
